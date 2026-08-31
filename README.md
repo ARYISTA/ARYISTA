@@ -4,7 +4,7 @@
 
 I build practical AI systems with a focus on **backend engineering, intelligent workflows, reliability, and production-ready architecture**.
 
-My current work sits at the intersection of **AI/ML, LLMs, backend systems, and distributed application design** — with an emphasis on building systems that can be evaluated, secured, and scaled beyond a prototype.
+My current work sits at the intersection of **AI/ML, LLMs, backend systems, and distributed application design** , with an emphasis on building systems that can be evaluated, secured, and scaled beyond a prototype.
 
 ---
 
